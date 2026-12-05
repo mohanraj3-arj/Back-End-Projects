@@ -53,5 +53,6 @@ public class StockReservation extends BaseE {
     @Column (name = "expires_At", nullable = false)
     private LocalDateTime expiresAt;
 
+    
 
 }
